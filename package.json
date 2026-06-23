@@ -1,0 +1,9 @@
+{
+  "name": "coffee-shop-showcase",
+  "version": "1.0.0",
+  "scripts": {
+    "type-check": "echo 'Skipping type-check for pure HTML project'",
+    "build": "echo 'Skipping build for pure HTML project'",
+    "lint": "echo 'Skipping lint for pure HTML project'"
+  }
+}
